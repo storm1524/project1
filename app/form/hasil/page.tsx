@@ -20,11 +20,11 @@ function HasilContent() {
   let rate = 0.17 // default 17% per tahun
   
   if (status === "PNS" || status === "BUMN") {
-    rate = 0.0825
+    rate = 0.0888
   } else if (status === "Swasta" && (instansi.toLowerCase() === "chakra jawara" || instansi.toLowerCase() === "cakra jawara")) {
     rate = 0.105
   } else if (status === "Swasta") {
-    rate = 0.17
+    rate = 0.18
   }
 
   // Perhitungan cicilan sederhana (flat annuity)
