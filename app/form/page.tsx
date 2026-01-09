@@ -35,6 +35,13 @@ export default function FormStep1() {
           >
             Swasta
           </button>
+          <button
+            onClick={() => handleSelect("Lainnya")}
+            style={{ backgroundColor: '#edb436' }}
+            className="w-full px-4 py-2 text-white rounded-xl hover:bg-purple-600"
+          >
+            Lainnya
+          </button>
         </div>
       </div>
     </main>

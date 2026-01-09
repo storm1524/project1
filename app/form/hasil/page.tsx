@@ -17,13 +17,13 @@ function HasilContent() {
   const tenor = Number(searchParams.get("tenor") || 0)
 
   // Tentukan rate bunga berdasarkan status dan instansi
-  let rate = 0.17 // default 17% per tahun
+  let rate = 0.18 // default 18% per tahun
   
   if (status === "PNS" || status === "BUMN") {
     rate = 0.0888
   } else if (status === "Swasta" && (instansi.toLowerCase() === "chakra jawara" || instansi.toLowerCase() === "cakra jawara")) {
     rate = 0.105
-  } else if (status === "Swasta") {
+  } else if (status === "Lainnya") {
     rate = 0.18
   }
 
